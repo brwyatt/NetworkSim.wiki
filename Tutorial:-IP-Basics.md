@@ -1,3 +1,5 @@
+NOTE: This tutorial has not been updated for the GUI and contains instructions for the interactive shell, only!
+
 Setup is similar to [Ethernet Basics](./Tutorial:-Ethernet-Basics), but uses IPDevice in order to enable the IP stack:
 
 ```
