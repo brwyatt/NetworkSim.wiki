@@ -12,8 +12,8 @@ pip install git+https://github.com/brwyatt/NetworkSim.git#egg=networksim
 ```
 
 ## Usage
-[GUI](./Usage:-GUI)
-[Python](./Usage:-Python)
+* [GUI](./Usage:-GUI)
+* [Python](./Usage:-Python)
 
 ## Tutorials/Lessons
 (These are still a WIP)
