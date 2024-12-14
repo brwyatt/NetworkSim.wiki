@@ -15,6 +15,10 @@ pip install git+https://github.com/brwyatt/NetworkSim.git#egg=networksim
 * [GUI](./Usage:-GUI)
 * [Python (Advanced)](./Usage:-Python-(Advanced))
 
+## Example Networks
+* [Simple Routing](./Examples:-Simple-Routing)
+* [Tier-3 Network](./Examples:-Tier‐3-Network)
+
 ## Tutorials/Lessons
 (These are still a WIP)
 * [Ethernet Basics](./Tutorial:-Ethernet-Basics)
