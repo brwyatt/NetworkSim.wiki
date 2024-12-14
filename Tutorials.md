@@ -1,4 +1,4 @@
 (These are still a WIP)
-* [Ethernet Basics](./Ethernet_Basics.md)
-* [IP Basics](./IP_Basics.md)
-* [Routing Basics](./Routing_Basics.md)
+* [Ethernet Basics](./Tutorial:-Ethernet-Basics)
+* [IP Basics](./Tutorial:-IP-Basics)
+* [Routing Basics](./Tutorial:-Routing-Basics)
