@@ -1,3 +1,5 @@
+NOTE: This tutorial has not been updated for the GUI and contains instructions for the interactive shell, only!
+
 Example setup of a simulation:
 
 ```
